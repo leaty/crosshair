@@ -1,0 +1,10 @@
+[package]
+name = "crosshair"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+memfd = "0.6.6"
+memmap2 = "0.9.12"
+wayland-client = "0.31.15"
+wayland-protocols-wlr = { version = "0.3.12", features = ["client"] }
